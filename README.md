@@ -32,7 +32,8 @@ Einstellungen bleiben. Du kannst ein neueres Setup auch von Hand über das alte 
 ## Deine Daten
 
 Accounts liegen nur auf deinem PC, die Anmeldungen sind mit dem Windows-Schutz deines Benutzerkontos verschlüsselt.
-Es gibt keinen Yolkai-Server und keine Telemetrie. Alles Weitere steht in [PRIVACY.md](PRIVACY.md).
+Es gibt keinen Yolkai-Server und keine Telemetrie. Beim Erkunden von Servern liest Yolkai die Spielerliste aus den Fenstern der
+erkundenden Clients, diese Bilder bleiben im Arbeitsspeicher. Alles Weitere steht in [PRIVACY.md](PRIVACY.md).
 
 **Gib nie deinen `.ROBLOSECURITY`-Cookie weiter**, auch nicht an jemanden, der dir bei Yolkai helfen will.
 
